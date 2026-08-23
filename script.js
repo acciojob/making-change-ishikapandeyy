@@ -4,8 +4,8 @@ const makeChange = (c) => {
 		q:25,
 		d:10,
 		n:5,
-		p:1
-	}
+		p:1 
+	} 
 	let q=Math.floor(c/obj.q)
 	   c=c%obj.q;
 	let d=Math.floor(c/obj.d)
@@ -22,5 +22,5 @@ const makeChange = (c) => {
 };
 
 // Do not the change the code below
-// const c = prompt("Enter c: ");
-// alert(JSON.stringify(makeChange(c)));
+const c =Number(prompt("Enter c: "));
+alert(JSON.stringify(makeChange(c)));
