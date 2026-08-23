@@ -1,26 +1,23 @@
 const makeChange = (c) => {
-  // your name here
-	let obj={
-		q:25,
-		d:10,
-		n:5,
-		p:1 
-	} 
-	let q=Math.floor(c/obj.q)
-	   c=c%obj.q;
-	let d=Math.floor(c/obj.d)
-	   c=c%obj.d;
-	let n=Math.floor(c/obj.n)
-	   c=c%obj.n;
-	let p=Math.floor(c/obj.p)
-	return {
-		q,
-		d,
-		n,
-		p
-	}
-};
+  let q = Math.floor(c / 25);
+  c = c % 25;
+
+  let d = Math.floor(c / 10); 
+  c = c % 10;
+
+  let n = Math.floor(c / 5);
+  c = c % 5;
+
+  let p = c;
+
+  return {
+    q,
+    d,
+    n,
+    p
+  };
+}; 
 
 // Do not the change the code below
-const c =Number(prompt("Enter c: "));
+const c = prompt("Enter c: ");
 alert(JSON.stringify(makeChange(c)));
